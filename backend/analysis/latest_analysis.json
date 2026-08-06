@@ -1,0 +1,13 @@
+{
+  "resume_score": 94,
+  "ats_score": 91,
+  "job_match": 88,
+  "latest_resume": "resume.pdf",
+  "uploaded_on": "2026-08-06 11:40",
+  "skills": [
+    "Python",
+    "FastAPI",
+    "React"
+  ],
+  "recommendation": "Add Docker and quantify achievements."
+}
